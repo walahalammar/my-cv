@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Walah Alammar CV</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #f9f9fb;
+            color: #333;
+            display: flex;
+            justify-content: center;
+            padding: 40px 15px;
+            margin: 0;
+        }
+        .container {
+            background: white;
+            width: 100%;
+            max-width: 650px;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+        }
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .profile-img {
+            width: 100px;
+            height: 100px;
+            background-color: #eee;
+            border-radius: 50%;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+        h1 { margin: 0; color: #4834d4; font-size: 28px; }
+        .title { color: #666; font-size: 18px; margin-top: 5px; }
+        
+        .section {
+            border-bottom: 1px solid #eee;
+            padding: 20px 0;
+        }
+        .header-wrapper {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        h2 { font-size: 20px; margin: 0; color: #2d3436; }
+        .toggle-btn {
+            background-color: #ebedff;
+            color: #4834d4;
+            border: none;
+            padding: 6px 14px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 13px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+        .toggle-btn:hover { background-color: #4834d4; color: white; }
+        .content { display: block; line-height: 1.7; }
+        ul { padding-left: 20px; margin: 10px 0; }
+        li { margin-bottom: 8px; }
+        .contact-info p { margin: 8px 0; }
+        a { color: #4834d4; text-decoration: none; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <div class="profile-img"></div>
+        <h1>Walah Alammar</h1>
+        <p class="title">Information Systems Student</p>
+    </header>
+
+    <div class="section">
+        <div class="header-wrapper">
+            <h2>Objective</h2>
+            <button class="toggle-btn" onclick="toggle('obj')">Show / Hide</button>
+        </div>
+        <div id="obj" class="content">
+            I am a dedicated Information Systems student at Shaqra University. I am passionate about technology and web development, seeking to apply my academic knowledge in a professional environment to solve real-world problems and enhance my technical expertise.
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="header-wrapper">
+            <h2>Education</h2>
+            <button class="toggle-btn" onclick="toggle('edu')">Show / Hide</button>
+        </div>
+        <div id="edu" class="content">
+            <ul>
+                <li>Bachelor of Information Systems - Shaqra University</li>
+                <li>Expected Graduation: 2027/2028</li>
+                <li>Current Academic Level: Level 6</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="header-wrapper">
+            <h2>Experience</h2>
+            <button class="toggle-btn" onclick="toggle('exp')">Show / Hide</button>
+        </div>
+        <div id="exp" class="content">
+            <ul>
+                <li>University Projects in Web Development</li>
+                <li>Collaborative Team Assignments and Case Studies</li>
+                <li>Data Analysis and Management Projects</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="header-wrapper">
+            <h2>Projects</h2>
+            <button class="toggle-btn" onclick="toggle('proj')">Show / Hide</button>
+        </div>
+        <div id="proj" class="content">
+            <ul>
+                <li><strong>CV Website:</strong> Interactive personal portfolio using HTML, CSS, and JavaScript.</li>
+                <li><strong>Amazon & Souq Case Study:</strong> Business analysis project for a web programming course.</li>
+                <li><strong>Inventory System:</strong> Database design and implementation for product storage.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="header-wrapper">
+            <h2>Technical Skills</h2>
+            <button class="toggle-btn" onclick="toggle('t-skills')">Show / Hide</button>
+        </div>
+        <div id="t-skills" class="content">
+            <ul>
+                <li>HTML5 & CSS3</li>
+                <li>JavaScript Basics</li>
+                <li>Web Programming Fundamentals</li>
+                <li>Working with Arrays and Objects</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="header-wrapper">
+            <h2>Soft Skills</h2>
+            <button class="toggle-btn" onclick="toggle('s-skills')">Show / Hide</button>
+        </div>
+        <div id="s-skills" class="content">
+            <ul>
+                <li>Effective Communication</li>
+                <li>Team Collaboration</li>
+                <li>Time Management</li>
+                <li>Problem Solving</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="header-wrapper">
+            <h2>Certifications</h2>
+            <button class="toggle-btn" onclick="toggle('cert')">Show / Hide</button>
+        </div>
+        <div id="cert" class="content">
+            <ul>
+                <li>Web Programming Foundations</li>
+                <li>Database Management Certificate</li>
+                <li>Introduction to HTML & CSS</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="header-wrapper">
+            <h2>Contact Details</h2>
+            <button class="toggle-btn" onclick="toggle('contact')">Show / Hide</button>
+        </div>
+        <div id="contact" class="content contact-info">
+            <p><strong>Phone:</strong> 0500121263</p>
+            <p><strong>Email:</strong> <a href="mailto:Walahalammar@gmail.com">Walahalammar@gmail.com</a></p>
+            <p><strong>Location:</strong> Shaqra, Saudi Arabia</p>
+        </div>
+    </div>
+</div>
+
+<script>
+    function toggle(id) {
+        var x = document.getElementById(id);
+        if (x.style.display === "none") {
+            x.style.display = "block";
+        } else {
+            x.style.display = "none";
+        }
+    }
+</script>
+
+</body>
+</html>
